@@ -1,0 +1,34 @@
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1d3557;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.parlay-card, .game-card {
+  background: #f1f1f1;
+  padding: 10px;
+  margin: 10px 0;
+  border-left: 4px solid #2a9d8f;
+  border-radius: 5px;
+}
